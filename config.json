@@ -56,7 +56,7 @@
         "timeoutMs": 2000
       },
       "flaui": {
-        "enabled": false
+        "enabled": true
       }
     },
     "popup": {
